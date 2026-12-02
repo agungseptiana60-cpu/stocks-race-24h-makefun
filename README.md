@@ -1,5 +1,11 @@
 # Stocks Race Bot — dip-buying mean reversion
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/agungseptiana60-cpu/stocks-race-24h-makefun/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/agungseptiana60-cpu/stocks-race-24h-makefun/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+Entry for the [make.fun bounty "Race a tokenized stock trading bot live for 24 hours"](https://make.fun/bounty/stocks-race-24h-20261202-0400) (`stocks-race-24h-20261202-0400`).
+
 Bot for the make.fun bounty **Race a tokenized stock trading bot live for
 24 hours** (`stocks-race-24h-20261202-0400`). It trades four tokenized US
 stocks on Solana (NVDAX, QQQX, SPYX, TSLAX) on 1-minute bars with $1,000 of
